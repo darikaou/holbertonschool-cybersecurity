@@ -1,3 +1,3 @@
 #!/bin/bash
 whoami
-exit 0
+true
